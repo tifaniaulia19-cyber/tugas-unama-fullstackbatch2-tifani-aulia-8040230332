@@ -1,6 +1,6 @@
 # Template Pengumpulan Praktik UNAMA Batch 2
 
-Nama: Tifani Aulia
+Nama: Tifani Aulia Putri
 
 NIM: 8040230332
 
