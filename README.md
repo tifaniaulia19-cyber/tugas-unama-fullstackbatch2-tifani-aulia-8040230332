@@ -4,7 +4,7 @@ Nama: Tifani Aulia
 
 NIM: 8040230332
 
-Kelas: [isi kelas]
+Kelas: FULLSTACK BATCH 2 MBKM
 
 Buka README di folder materi, kerjakan source sesuai brief, lalu bandingkan hasil dengan contoh output. Folder bukti diisi setelah menjalankan pengujian.
 
