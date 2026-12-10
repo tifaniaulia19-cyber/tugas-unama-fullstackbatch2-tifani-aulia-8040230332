@@ -1,0 +1,539 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --page: #fff6fa;
+  --glow-1: rgba(219, 39, 119, 0.16);
+  --glow-2: rgba(251, 191, 36, 0.14);
+  --surface: #ffffff;
+  --surface-soft: #fff6fa;
+  --surface-muted: #ffe6f0;
+  --input: #ffffff;
+  --ink: #241a20;
+  --muted: #7b6672;
+  --line: #f3d6e4;
+  --brand: #db2777;
+  --brand-ink: #be185d;
+  --brand-soft: #ffe6f0;
+  --brand-line: #fbcfe3;
+  --brand-contrast: #ffffff;
+  --danger: #b3123c;
+  --danger-soft: #ffe4e9;
+  --danger-line: #f7b7c4;
+  --focus-ring: rgba(219, 39, 119, 0.16);
+  --shadow: 0 18px 50px rgba(157, 23, 77, 0.12);
+}
+
+:root[data-tema="gelap"] {
+  --page: #171019;
+  --glow-1: rgba(244, 114, 182, 0.16);
+  --glow-2: rgba(251, 191, 36, 0.08);
+  --surface: #241826;
+  --surface-soft: #2d1f2f;
+  --surface-muted: #3a2739;
+  --input: #1d1420;
+  --ink: #fce7f3;
+  --muted: #c9aec0;
+  --line: #4a3045;
+  --brand: #f472b6;
+  --brand-ink: #fbcfe8;
+  --brand-soft: #432139;
+  --brand-line: #6b3557;
+  --brand-contrast: #2a0b1a;
+  --danger: #fda4af;
+  --danger-soft: #4c1d2a;
+  --danger-line: #7f2438;
+  --focus-ring: rgba(244, 114, 182, 0.28);
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.42);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 48px 20px;
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 0%, var(--glow-1), transparent 40%),
+    radial-gradient(circle at 92% 8%, var(--glow-2), transparent 34%),
+    var(--page);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+#root {
+  width: 100%;
+}
+
+.halaman {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 26px;
+}
+
+.header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  color: var(--brand-ink);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--brand);
+}
+
+.tombol-tema {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border: 1px solid var(--brand-line);
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand-ink);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+}
+
+.tombol-tema:hover {
+  transform: translateY(-1px);
+  border-color: var(--brand);
+}
+
+.tombol-tema:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px var(--focus-ring);
+}
+
+.tombol-tema-ikon {
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+h1 {
+  margin: 16px 0 8px;
+  font-size: clamp(2.1rem, 6vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+}
+
+.deskripsi {
+  margin: 0;
+  max-width: 62ch;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.tata-letak {
+  display: grid;
+  grid-template-columns: minmax(0, 350px) minmax(0, 1fr);
+  align-items: start;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.kartu {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.kartu-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.08rem;
+  letter-spacing: -0.02em;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand-ink);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.chip--edit {
+  background: var(--surface-muted);
+}
+
+.chip--kategori {
+  justify-self: start;
+  background: var(--surface-muted);
+  color: var(--brand-ink);
+  font-size: 0.62rem;
+}
+
+.form-kontak {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field label {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--input);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9rem;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background 0.25s ease;
+}
+
+.field input::placeholder {
+  color: color-mix(in srgb, var(--muted) 62%, transparent);
+}
+
+.field input:hover,
+.field select:hover {
+  border-color: var(--brand-line);
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 4px var(--focus-ring);
+}
+
+.field input[aria-invalid="true"],
+.field select[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.error {
+  margin: 0;
+  color: var(--danger);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.aksi-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.tombol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 11px 18px;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease,
+    color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.tombol:hover {
+  transform: translateY(-1px);
+}
+
+.tombol:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px var(--focus-ring);
+}
+
+.tombol--kecil {
+  padding: 7px 12px;
+  border-radius: 9px;
+  font-size: 0.74rem;
+}
+
+.tombol--primary {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--brand-contrast);
+  box-shadow: 0 10px 22px rgba(219, 39, 119, 0.18);
+}
+
+.tombol--primary:hover {
+  background: var(--brand-ink);
+  border-color: var(--brand-ink);
+}
+
+.tombol--ghost {
+  background: var(--surface-soft);
+  border-color: var(--line);
+  color: var(--brand-ink);
+}
+
+.tombol--ghost:hover {
+  border-color: var(--brand-line);
+  background: var(--surface-muted);
+}
+
+.tombol--hapus {
+  background: transparent;
+  border-color: transparent;
+  color: var(--danger);
+}
+
+.tombol--hapus:hover {
+  background: var(--danger-soft);
+  border-color: var(--danger-line);
+}
+
+.status {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 18px;
+  padding: 22px 18px;
+  border: 1px dashed var(--brand-line);
+  border-radius: 14px;
+  background: var(--surface-soft);
+}
+
+.status--error {
+  border-style: solid;
+  border-color: var(--danger-line);
+  background: var(--danger-soft);
+}
+
+.status-judul {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 800;
+}
+
+.status--error .status-judul {
+  color: var(--danger);
+}
+
+.status-teks {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.status--error .tombol {
+  margin-top: 12px;
+}
+
+.status-ikon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--brand-soft);
+  color: var(--brand-ink);
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.status--error .status-ikon {
+  background: color-mix(in srgb, var(--danger) 18%, transparent);
+  color: var(--danger);
+}
+
+.spinner {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  margin-top: 4px;
+  border: 3px solid var(--brand-soft);
+  border-top-color: var(--brand);
+  border-radius: 50%;
+  animation: putar 0.8s linear infinite;
+}
+
+@keyframes putar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.daftar-kontak {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+}
+
+.kontak {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: var(--surface-soft);
+  transition: border-color 0.18s ease, background 0.25s ease, box-shadow 0.18s ease;
+}
+
+.kontak--diedit {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: var(--brand);
+  color: var(--brand-contrast);
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.info-kontak {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.nama-kontak {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.email-kontak {
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.email-kontak:hover {
+  color: var(--brand-ink);
+  text-decoration: underline;
+}
+
+.info-kontak .chip {
+  margin-top: 6px;
+}
+
+.aksi-kontak {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.catatan {
+  margin: 16px 4px 0;
+  color: var(--muted);
+  font-size: 0.76rem;
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  .tata-letak {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 28px 14px;
+  }
+
+  .kartu {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .kontak {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .aksi-kontak {
+    grid-column: 1 / -1;
+    justify-content: flex-end;
+  }
+
+  .header-bar {
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Profil mahasiswa Tifani Aulia: biodata, keterampilan, target belajar, dan kontak.">
+  <title>Profil Mahasiswa — Tifani Aulia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1b211e;
+      --muted: #636c67;
+      --line: #e0e5e1;
+      --surface: #ffffff;
+      --page: #f4f6f3;
+      --accent: #4f6b5d;
+      --accent-dark: #34493f;
+      --accent-soft: #edf2ee;
+      --accent-border: #c7d5cc;
+      --sand: #d8cbb7;
+      --sand-soft: #f2ede4;
+      --radius-lg: 26px;
+      --radius-md: 16px;
+      --shadow: 0 24px 70px rgba(34, 48, 40, 0.08), 0 2px 8px rgba(34, 48, 40, 0.04);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 96px;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 8% 0%, rgba(79, 107, 93, 0.16), transparent 34rem),
+        radial-gradient(circle at 100% 14%, rgba(168, 164, 148, 0.18), transparent 36rem),
+        radial-gradient(circle at 50% 100%, rgba(120, 113, 105, 0.08), transparent 40rem),
+        linear-gradient(160deg, #eef2ee 0%, #f7f8f5 46%, #ffffff 100%);
+      color: var(--ink);
+      font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    ::selection {
+      background: var(--accent-border);
+      color: #24352c;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid rgba(79, 107, 93, 0.35);
+      outline-offset: 2px;
+    }
+
+    .shell {
+      width: min(1120px, calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      z-index: 100;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: top 0.18s ease;
+    }
+
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid rgba(224, 229, 225, 0.9);
+      background: rgba(244, 246, 243, 0.88);
+      backdrop-filter: blur(14px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 72px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+    }
+
+    .brand strong {
+      font-weight: 800;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+      place-items: center;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #647b6d, #2f453a);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 8px 18px rgba(47, 69, 58, 0.22);
+    }
+
+    .site-header nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .site-header nav a {
+      padding: 8px 12px;
+      border-radius: 10px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .site-header nav a:hover {
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+    }
+
+    .site-header nav .nav-cta {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 8px 18px rgba(52, 73, 63, 0.18);
+    }
+
+    .site-header nav .nav-cta:hover {
+      background: var(--accent-dark);
+      color: #ffffff;
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
+      gap: 48px;
+      align-items: center;
+      padding: 72px 0 56px;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent-dark);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      margin: 0 0 18px;
+      font-size: clamp(2.6rem, 6vw, 4.3rem);
+      font-weight: 800;
+      line-height: 0.98;
+      letter-spacing: -0.06em;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(120deg, var(--accent), #6f8779 62%, #a79a84);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .lead {
+      max-width: 58ch;
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 1.02rem;
+      line-height: 1.75;
+    }
+
+    .lead strong {
+      color: var(--ink);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 11px 20px;
+      border: 1px solid transparent;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      line-height: 1.4;
+      text-decoration: none;
+      cursor: pointer;
+      transition:
+        transform 0.18s ease,
+        background-color 0.18s ease,
+        border-color 0.18s ease,
+        color 0.18s ease,
+        box-shadow 0.18s ease;
+    }
+
+    .button-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 10px 22px rgba(52, 73, 63, 0.2);
+    }
+
+    .button-primary:hover {
+      background: var(--accent-dark);
+      box-shadow: 0 12px 26px rgba(52, 73, 63, 0.26);
+      transform: translateY(-1px);
+    }
+
+    .button-secondary {
+      border-color: var(--line);
+      background: #ffffff;
+      color: #414a45;
+    }
+
+    .button-secondary:hover {
+      border-color: var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .hero-meta li {
+      padding: 13px 14px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.68);
+    }
+
+    .hero-meta strong {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 800;
+    }
+
+    .hero-meta span {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 0.74rem;
+    }
+
+    .profile-card {
+      position: relative;
+      overflow: hidden;
+      padding: 34px;
+      border-radius: 28px;
+      background: linear-gradient(145deg, #1e2722 0%, #3f5448 58%, #1a201d 115%);
+      color: #ffffff;
+      box-shadow: 0 30px 64px rgba(31, 44, 37, 0.26);
+    }
+
+    .profile-card::before {
+      content: "";
+      position: absolute;
+      top: -90px;
+      right: -70px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(216, 203, 183, 0.26), transparent 68%);
+      pointer-events: none;
+    }
+
+    .profile-card::after {
+      content: "";
+      position: absolute;
+      right: -30px;
+      bottom: -80px;
+      width: 230px;
+      height: 230px;
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .profile-card > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .profile-label {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 10px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      line-height: 1.5;
+      text-transform: uppercase;
+    }
+
+    .profile-head {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin: 24px 0 26px;
+      padding-right: 4.5rem;
+    }
+
+    .profile-avatar {
+      display: block;
+      width: 6.2rem;
+      height: 6.2rem;
+      flex-shrink: 0;
+      border: 3px solid rgba(216, 203, 183, 0.65);
+      border-radius: 50%;
+      object-fit: cover;
+      background: #4b5d52;
+    }
+
+    .profile-name {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.04em;
+    }
+
+    .profile-role {
+      margin: 0.25rem 0 0;
+      color: rgba(255, 255, 255, 0.68);
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    .profile-details {
+      display: grid;
+      gap: 0;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .profile-details li {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 12px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .profile-details span {
+      color: rgba(255, 255, 255, 0.58);
+      font-size: 0.78rem;
+    }
+
+    .profile-details strong {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .profile-note {
+      margin: 20px 0 0;
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 0.72rem;
+      line-height: 1.6;
+    }
+
+    /* Sections */
+    .section {
+      padding: 28px 0;
+    }
+
+    .section-heading {
+      max-width: 640px;
+      margin-bottom: 22px;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.6rem, 3vw, 2.15rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.04em;
+    }
+
+    .section-heading p:last-child {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    /* Biodata */
+    .biodata-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+      gap: 36px;
+      padding: 30px;
+    }
+
+    .biodata-copy p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .biodata-copy p:last-child {
+      margin-bottom: 0;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin: 0;
+    }
+
+    .facts div {
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #f8faf8;
+    }
+
+    .facts dt {
+      color: var(--muted);
+      font-size: 0.66rem;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    .facts dd {
+      margin: 3px 0 0;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    /* Keterampilan */
+    .skills-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      padding: 26px 30px;
+    }
+
+    .skills-panel > p {
+      max-width: 36ch;
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 9px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .skills li {
+      padding: 7px 14px;
+      border: 1px solid var(--accent-border);
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .skills li:nth-child(even) {
+      border-color: #ddd4c5;
+      background: var(--sand-soft);
+      color: #5f5343;
+    }
+
+    /* Target belajar */
+    .target-list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: target;
+    }
+
+    .target-list li {
+      position: relative;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--surface);
+      box-shadow: 0 18px 44px rgba(34, 48, 40, 0.06);
+      counter-increment: target;
+    }
+
+    .target-list li::before {
+      content: "0" counter(target);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      margin-bottom: 16px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .target-list li:nth-child(2)::before {
+      background: var(--sand-soft);
+      color: #6b5c48;
+    }
+
+    .target-list li:nth-child(3)::before {
+      background: #eceeea;
+      color: #4f5a53;
+    }
+
+    .target-list strong {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 1.02rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .target-list span {
+      color: var(--muted);
+      font-size: 0.86rem;
+      line-height: 1.65;
+    }
+
+    /* Contact */
+    .contact-card {
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
+      gap: 32px;
+      align-items: center;
+      padding: 38px;
+      border-radius: 28px;
+      background: linear-gradient(140deg, #24302a 0%, #43594c 62%, #202723 100%);
+      color: #ffffff;
+      box-shadow: 0 28px 60px rgba(31, 44, 37, 0.24);
+    }
+
+    .contact-card::before {
+      content: "";
+      position: absolute;
+      top: -100px;
+      left: -60px;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(216, 203, 183, 0.2), transparent 68%);
+      pointer-events: none;
+    }
+
+    .contact-card > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-card .eyebrow {
+      color: var(--sand);
+    }
+
+    .contact-card h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.7rem, 3vw, 2.2rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.04em;
+    }
+
+    .contact-card p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.9rem;
+      line-height: 1.75;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .contact-list li {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 14px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .contact-list span {
+      color: rgba(255, 255, 255, 0.58);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .contact-list a,
+    .contact-list strong {
+      color: #ffffff;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-align: right;
+      text-decoration: none;
+    }
+
+    .contact-list a {
+      text-decoration: underline;
+      text-decoration-color: rgba(216, 203, 183, 0.65);
+      text-underline-offset: 3px;
+    }
+
+    .contact-list a:hover {
+      color: var(--sand);
+    }
+
+    /* Footer */
+    .site-footer {
+      margin-top: 44px;
+      border-top: 1px solid var(--line);
+      background: #ffffff;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 0;
+      color: #9aa39d;
+      font-size: 0.76rem;
+    }
+
+    .footer-inner p {
+      margin: 0;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 56px 0 42px;
+      }
+
+      .profile-card {
+        max-width: 540px;
+      }
+
+      .biodata-panel,
+      .contact-card {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .shell {
+        width: min(1120px, calc(100% - 28px));
+      }
+
+      .header-inner {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 12px 0;
+      }
+
+      .site-header nav {
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 2px;
+      }
+
+      .site-header nav a {
+        white-space: nowrap;
+      }
+
+      .hero {
+        padding-top: 40px;
+      }
+
+      .hero-meta {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-card {
+        padding: 26px;
+      }
+
+      .profile-head {
+        padding-right: 0;
+      }
+
+      .section {
+        padding: 22px 0;
+      }
+
+      .biodata-panel {
+        padding: 22px;
+      }
+
+      .facts,
+      .target-list {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-panel {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px;
+      }
+
+      .skills {
+        justify-content: flex-start;
+      }
+
+      .contact-card {
+        padding: 26px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Profil Tifani Aulia, kembali ke atas">
+        <span class="brand-mark" aria-hidden="true">TA</span>
+        <span>Profil <strong>Mahasiswa</strong></span>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Portofolio</a>
+        <a class="nav-cta" href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten">
+    <section class="hero shell" aria-labelledby="judul-profil">
+      <div class="hero-copy">
+        <p class="eyebrow">Profil mahasiswa · Sistem Informasi</p>
+        <h1 id="judul-profil">Tifani <span>Aulia</span></h1>
+        <p class="lead">
+          Halo! Saya <strong>Tifani Aulia</strong>, mahasiswa Sistem Informasi yang
+          <em>antusias</em> mempelajari pengembangan web. Saya senang mengubah ide
+          menjadi halaman yang rapi, mudah dibaca, dan nyaman digunakan.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/" target="_blank" rel="noopener noreferrer">Buka portofolio</a>
+          <a class="button button-secondary" href="#kontak">Hubungi saya</a>
+        </div>
+        <ul class="hero-meta" aria-label="Ringkasan profil">
+          <li><strong>NIM 8040230332</strong><span>Mahasiswa aktif</span></li>
+          <li><strong>Sistem Informasi</strong><span>Program studi</span></li>
+          <li><strong>Kupang, NTT</strong><span>Domisili</span></li>
+        </ul>
+      </div>
+
+      <aside class="profile-card" aria-label="Kartu profil">
+        <span class="profile-label">Profil mahasiswa</span>
+        <div class="profile-head">
+          <img class="profile-avatar" src="assets/foto.jpg" alt="Foto Tifani Aulia" width="99" height="99">
+          <div>
+            <p class="profile-name">Tifani Aulia</p>
+            <p class="profile-role">Sistem Informasi · Angkatan 2023</p>
+          </div>
+        </div>
+        <ul class="profile-details">
+          <li><span>NIM</span><strong>8040230332</strong></li>
+          <li><span>Program studi</span><strong>Sistem Informasi</strong></li>
+          <li><span>Domisili</span><strong>Kupang, NTT</strong></li>
+        </ul>
+        <p class="profile-note">Terbuka untuk belajar bersama, kolaborasi proyek, dan diskusi seputar web.</p>
+      </aside>
+    </section>
+
+    <section id="biodata" class="section shell" aria-labelledby="judul-biodata">
+      <div class="section-heading">
+        <p class="eyebrow">Tentang saya</p>
+        <h2 id="judul-biodata">Biodata</h2>
+        <p>Ringkasan singkat tentang latar belakang dan hal yang sedang saya pelajari.</p>
+      </div>
+      <div class="panel biodata-panel">
+        <div class="biodata-copy">
+          <p>
+            Saya adalah mahasiswa <strong>Sistem Informasi</strong> yang tertarik pada
+            perpaduan antara teknologi dan pengalaman pengguna. Saat ini saya sedang
+            memperdalam dasar-dasar pengembangan web, mulai dari struktur HTML yang
+            semantik hingga tata letak CSS yang responsif.
+          </p>
+          <p>
+            Saya percaya bahwa halaman yang baik bukan hanya terlihat menarik, tetapi juga
+            <em>mudah dipahami</em> dan dapat digunakan oleh siapa saja. Karena itu, saya
+            senang berlatih membangun antarmuka yang sederhana, konsisten, dan aksesibel.
+          </p>
+        </div>
+        <dl class="facts">
+          <div>
+            <dt>Nama lengkap</dt>
+            <dd>Tifani Aulia</dd>
+          </div>
+          <div>
+            <dt>NIM</dt>
+            <dd>8040230332</dd>
+          </div>
+          <div>
+            <dt>Program studi</dt>
+            <dd>Sistem Informasi</dd>
+          </div>
+          <div>
+            <dt>Domisili</dt>
+            <dd>Kupang, NTT</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="keterampilan" class="section shell" aria-labelledby="judul-keterampilan">
+      <div class="section-heading">
+        <p class="eyebrow">Kemampuan</p>
+        <h2 id="judul-keterampilan">Keterampilan</h2>
+        <p>Keterampilan yang sedang saya kembangkan melalui latihan dan proyek kecil.</p>
+      </div>
+      <div class="panel skills-panel">
+        <p>
+          Fokus saya adalah membangun fondasi front-end yang kuat, lalu menambah
+          kemampuan baru sedikit demi sedikit melalui praktik langsung.
+        </p>
+        <ul class="skills" aria-label="Daftar keterampilan">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Git &amp; GitHub</li>
+          <li>Dasar JavaScript</li>
+          <li>Desain antarmuka</li>
+          <li>Responsive design</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="target" class="section shell" aria-labelledby="judul-target">
+      <div class="section-heading">
+        <p class="eyebrow">Rencana belajar</p>
+        <h2 id="judul-target">Target Belajar</h2>
+        <p>Tiga target yang saya susun secara berurutan agar proses belajar lebih terarah.</p>
+      </div>
+      <ol class="target-list">
+        <li>
+          <strong>Menguasai HTML</strong>
+          <span>Memahami struktur dokumen dan elemen semantik agar konten mudah dibaca.</span>
+        </li>
+        <li>
+          <strong>Memperdalam CSS</strong>
+          <span>Berlatih tata letak responsif, tipografi, warna, dan komponen yang konsisten.</span>
+        </li>
+        <li>
+          <strong>Mempelajari JavaScript</strong>
+          <span>Menambahkan interaksi agar halaman lebih hidup dan mudah digunakan.</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Bagian kontak: tujuan tautan internal #kontak -->
+    <section id="kontak" class="section shell" aria-labelledby="judul-kontak">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow">Mari terhubung</p>
+          <h2 id="judul-kontak">Kontak</h2>
+          <p>
+            Ingin berdiskusi, bertanya, atau berkolaborasi? Silakan hubungi saya melalui
+            email. Saya akan berusaha membalas pesan secepat mungkin.
+          </p>
+        </div>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:tifani@example.com">tifani@example.com</a></li>
+          <li><span>Lokasi</span><strong>Kupang, Nusa Tenggara Timur</strong></li>
+          <li><span>Portofolio</span><a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>&copy; 2026 Tifani Aulia · Profil Mahasiswa</p>
+      <p>Materi 01 — HTML Dasar</p>
+    </div>
+  </footer>
+</body>
+</html>

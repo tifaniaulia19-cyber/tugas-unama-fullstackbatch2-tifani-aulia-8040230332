@@ -1,0 +1,14 @@
+{
+  "name": "materi-05-katalog-kelas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Katalog kelas - latihan Tailwind CSS v4",
+  "scripts": {
+    "start": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./src/output.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}

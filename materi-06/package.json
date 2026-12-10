@@ -1,0 +1,15 @@
+{
+  "name": "materi-06-form-tema",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Form pendaftaran bertema terang dan gelap - latihan Tailwind CSS lanjutan",
+  "scripts": {
+    "start": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./src/output.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "@tailwindcss/forms": "^0.5.10",
+    "tailwindcss": "^4.1.0"
+  }
+}

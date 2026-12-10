@@ -1,0 +1,14 @@
+$ node tiket.js
+Sesi A — 2 tiket dipesan. Sisa 3.
+Sesi B — Sisa 3.
+Sesi A — Pemesanan 4 tiket ditolak. Sisa 3.
+Hoisting — declaration berhasil; expression menghasilkan ReferenceError.
+
+$ node tiket.js validasi
+=== Uji validasi jumlah tiket ===
+0 -> ditolak (jumlah harus lebih dari 0). Sisa 5.
+1.5 -> ditolak (jumlah harus bilangan bulat). Sisa 5.
+-1 -> ditolak (jumlah harus lebih dari 0). Sisa 5.
+"2" -> ditolak (jumlah harus bilangan bulat). Sisa 5.
+2 -> diterima. Sisa 3.
+6 -> ditolak (melebihi sisa kuota). Sisa 3.

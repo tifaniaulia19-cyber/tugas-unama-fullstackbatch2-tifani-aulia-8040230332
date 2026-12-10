@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Checklist persiapan workshop dengan DOM dan event JavaScript.">
+  <title>Checklist Persiapan Workshop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="halaman">
+    <header class="header">
+      <p class="eyebrow">Materi 11 · DOM dan Event</p>
+      <h1>Checklist Workshop</h1>
+      <p class="deskripsi">
+        Catat persiapan acara, tandai yang sudah beres, dan hapus item yang tidak dibutuhkan.
+      </p>
+    </header>
+
+    <section class="panel" aria-labelledby="judul-panel">
+      <div class="panel-head">
+        <h2 id="judul-panel">Persiapan</h2>
+        <p id="jumlah" class="penghitung" aria-live="polite">0 item aktif</p>
+      </div>
+
+      <form id="form-item" class="form" novalidate>
+        <label for="judul" class="sr-only">Judul item persiapan</label>
+        <input
+          id="judul"
+          name="judul"
+          type="text"
+          placeholder="Contoh: Siapkan laptop"
+          autocomplete="off"
+        >
+        <button type="submit" class="tombol-tambah">Tambah</button>
+      </form>
+      <p id="form-error" class="error" role="alert" hidden>Judul tidak boleh kosong.</p>
+
+      <ul id="daftar" class="daftar" aria-labelledby="judul-panel"></ul>
+      <p id="kosong" class="kosong" role="status">
+        Belum ada item. Tambahkan persiapan pertama.
+      </p>
+    </section>
+
+    <p class="catatan">Klik tombol status untuk menandai selesai atau aktif kembali.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

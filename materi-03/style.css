@@ -1,0 +1,282 @@
+/* Materi 03 - Kartu profil mentor (vibes mirip Materi 02) */
+:root {
+  --ink: #111113;
+  --muted: #5b5560;
+  --line: #f4d4e4;
+  --surface: #ffffff;
+  --page: #fff6fb;
+  --accent: #ec4899;
+  --accent-dark: #be185d;
+  --accent-soft: #fce7f3;
+  --accent-border: #f9a8d4;
+  --shadow: 0 24px 70px rgba(157, 23, 77, 0.08), 0 2px 8px rgba(157, 23, 77, 0.04);
+  --radius-lg: 26px;
+  --radius-md: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.65;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 8% 0%, rgba(236, 72, 153, 0.22), transparent 34rem),
+    radial-gradient(circle at 100% 14%, rgba(244, 114, 182, 0.18), transparent 36rem),
+    radial-gradient(circle at 50% 100%, rgba(251, 113, 133, 0.1), transparent 40rem),
+    linear-gradient(160deg, #fff1f8 0%, #fff6fb 46%, #ffffff 100%);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--accent-border);
+  color: #500724;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+.page-shell {
+  width: min(1120px, calc(100% - 40px));
+  margin-inline: auto;
+  padding: 3.5rem 0 4rem;
+}
+
+.page-head {
+  max-width: 40rem;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--accent-dark);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.page-title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.06em;
+  color: var(--ink);
+}
+
+.page-title span {
+  background: linear-gradient(120deg, var(--accent), #db2777 70%, #f472b6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.page-desc {
+  margin: 0 auto;
+  max-width: 36rem;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.card-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.mentor-card {
+  position: relative;
+  width: min(100%, 28rem);
+  margin: 0 auto;
+  padding: 1.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.mentor-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent), #db2777 55%, #fb7185);
+}
+
+.mentor-card__badge {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--accent), #db2777);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 18px rgba(236, 72, 153, 0.25);
+}
+
+.mentor-card__top {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  padding-right: 4.5rem;
+}
+
+.mentor-card__photo {
+  display: block;
+  width: 5.5rem;
+  height: 5.5rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 3px solid var(--accent-soft);
+  object-fit: cover;
+}
+
+.mentor-card__intro {
+  min-width: 0;
+}
+
+.mentor-card__eyebrow {
+  margin: 0 0 0.25rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.mentor-card__name {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+}
+
+.mentor-card__skill {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.mentor-card__bio {
+  max-height: 11.25rem;
+  margin-bottom: 1.25rem;
+  padding: 1rem 0.75rem 1rem 0;
+  overflow: auto;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.mentor-card__bio p {
+  margin: 0 0 0.85rem;
+  color: #3f3f46;
+  font-size: 0.92rem;
+}
+
+.mentor-card__bio p:last-child {
+  margin-bottom: 0;
+}
+
+.mentor-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.mentor-card__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.625rem 1.125rem;
+  border: 1px solid var(--accent-border);
+  border-radius: 0.75rem;
+  background: #ffffff;
+  color: var(--accent-dark);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.mentor-card__link:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: #9d174d;
+  transform: translateY(-1px);
+}
+
+.mentor-card__link--primary {
+  border-color: transparent;
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 10px 22px rgba(236, 72, 153, 0.26);
+}
+
+.mentor-card__link--primary:hover {
+  background: var(--accent-dark);
+  color: #ffffff;
+  box-shadow: 0 12px 26px rgba(190, 24, 93, 0.3);
+}
+
+@media (max-width: 640px) {
+  .page-shell {
+    width: min(1120px, calc(100% - 28px));
+    padding: 2.5rem 0 3rem;
+  }
+
+  .mentor-card {
+    padding: 1.25rem;
+  }
+
+  .mentor-card__top {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-right: 0;
+  }
+
+  .mentor-card__badge {
+    top: 1rem;
+    right: 1rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .mentor-card__actions {
+    width: 100%;
+  }
+
+  .mentor-card__link {
+    width: 100%;
+  }
+}

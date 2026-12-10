@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Halaman terima kasih pendaftaran Workshop Web Dasar.">
+  <title>Terima Kasih — Workshop Web Dasar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Workshop Web Dasar, kembali ke beranda">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span>Workshop <strong>Web Dasar</strong></span>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="index.html#pendaftaran">Daftar lagi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="thanks-main shell">
+    <section class="thanks-card" aria-labelledby="judul-terima-kasih">
+      <span class="thanks-icon" aria-hidden="true">✓</span>
+      <p class="eyebrow">Pendaftaran diterima</p>
+      <h1 id="judul-terima-kasih">Terima kasih sudah mendaftar.</h1>
+      <p>
+        Data pendaftaran Workshop Web Dasar sudah kami terima.
+        Panitia akan menghubungi kamu melalui email.
+      </p>
+
+      <dl class="thanks-summary" id="ringkasan" hidden>
+        <div>
+          <dt>Nama</dt>
+          <dd id="ringkasan-nama">—</dd>
+        </div>
+        <div>
+          <dt>Email</dt>
+          <dd id="ringkasan-email">—</dd>
+        </div>
+        <div>
+          <dt>Kelas</dt>
+          <dd id="ringkasan-kelas">—</dd>
+        </div>
+        <div>
+          <dt>Tipe peserta</dt>
+          <dd id="ringkasan-tipe">—</dd>
+        </div>
+      </dl>
+
+      <p id="ringkasan-kosong">
+        Tidak ada data pendaftaran pada URL. Silakan kembali ke halaman workshop
+        untuk mengisi formulir.
+      </p>
+
+      <a class="button button-primary" href="index.html">Kembali ke halaman workshop</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>&copy; 2026 Tifani Aulia · Workshop Web Dasar</p>
+      <p>Materi 02 — HTML Semantik dan Form</p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const params = new URLSearchParams(window.location.search);
+      const map = {
+        kelas: {
+          "kelas-a": "Kelas A — Lab Komputer 1",
+          "kelas-b": "Kelas B — Lab Komputer 2",
+          "kelas-c": "Kelas C — Online"
+        },
+        tipe: {
+          mahasiswa: "Mahasiswa",
+          siswa: "Siswa",
+          umum: "Umum"
+        }
+      };
+
+      const values = {
+        nama: params.get("nama") || "—",
+        email: params.get("email") || "—",
+        kelas: map.kelas[params.get("kelas")] || params.get("kelas") || "—",
+        tipe: map.tipe[params.get("tipe")] || params.get("tipe") || "—"
+      };
+
+      const hasData = ["nama", "email", "kelas", "tipe"].some((key) => params.get(key));
+      if (!hasData) return;
+
+      Object.entries(values).forEach(([key, value]) => {
+        const target = document.getElementById(`ringkasan-${key}`);
+        if (target) target.textContent = value;
+      });
+
+      document.getElementById("ringkasan").hidden = false;
+      document.getElementById("ringkasan-kosong").hidden = true;
+    })();
+  </script>
+</body>
+</html>

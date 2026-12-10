@@ -1,0 +1,50 @@
+$ node kasir.js anggota
+STRUK KANTIN
+Roti x2      Rp40.000
+Susu x1      Rp15.000
+Subtotal     Rp55.000
+Diskon       Rp5.500
+Total        Rp49.500
+
+$ node kasir.js nonanggota
+STRUK KANTIN
+Roti x2      Rp40.000
+Susu x1      Rp15.000
+Subtotal     Rp55.000
+Diskon       Rp0
+Total        Rp55.000
+
+$ node kasir.js hapus-susu
+=== Susu dihapus ===
+STRUK KANTIN
+Roti x2      Rp40.000
+Subtotal     Rp40.000
+Diskon       Rp0
+Total        Rp40.000
+
+$ node kasir.js validasi
+=== Uji validasi kuantitas ===
+""       -> ditolak: kosong
+"   "    -> ditolak: kosong
+"abc"    -> ditolak: bukan angka
+"0"      -> ditolak: nol
+"-1"     -> ditolak: negatif
+"1.5"    -> ditolak: pecahan
+"2"      -> diterima (2)
+
+=== Keranjang berisi input tidak valid ===
+Ditolak: Roti — kosong
+Ditolak: Susu — bukan angka
+Ditolak: Kopi — nol
+Ditolak: Air Mineral — negatif
+Ditolak: Mie Instan — pecahan
+Baris valid: 0
+Subtotal: Rp0 (tidak ada baris yang dihitung)
+
+$ node kasir.js katalog
+PRODUK TERSEDIA
+1. Roti           Rp20.000
+2. Susu           Rp15.000
+3. Kopi           Rp8.000
+4. Air Mineral    Rp5.000
+5. Mie Instan     Rp12.000

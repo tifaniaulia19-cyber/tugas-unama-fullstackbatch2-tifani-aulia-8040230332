@@ -1,0 +1,27 @@
+$ node perpustakaan.js
+BK-001 · Dasar HTML · Fisik · Maksimal 7 hari
+BK-002 · Dasar JavaScript · Digital · Maksimal 3 hari
+BK-001 berhasil dipinjam.
+BK-001 sudah dipinjam.
+BK-001 berhasil dikembalikan.
+Method publik dibagi lewat prototype: true.
+
+$ node perpustakaan.js validasi
+=== Uji validasi kode ===
+BK-001 -> valid
+BK-999 -> valid
+ABC -> ditolak
+BK-01 -> ditolak
+bk-001 -> ditolak
+Constructor menolak ABC: Kode buku tidak valid: ABC
+
+=== Uji status peminjaman ===
+BK-004 belum dipinjam.
+BK-004 berhasil dipinjam.
+BK-004 sudah dipinjam.
+BK-004 berhasil dikembalikan.
+BK-004 berhasil dipinjam.
+
+=== Durasi tiap jenis ===
+BK-005 · Buku Fisik · Fisik · Maksimal 7 hari
+BK-006 · Buku Digital · Digital · Maksimal 3 hari

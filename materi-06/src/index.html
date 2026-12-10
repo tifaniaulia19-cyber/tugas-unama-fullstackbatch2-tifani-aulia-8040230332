@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Form pendaftaran kelas dengan tema terang dan gelap menggunakan Tailwind CSS.">
+  <title>Form Pendaftaran — Materi 06</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="output.css">
+</head>
+<body class="min-h-screen bg-surface-muted font-sans text-ink antialiased transition-colors dark:bg-slate-950 dark:text-slate-100">
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute -left-32 -top-24 h-96 w-96 rounded-full bg-brand-soft/70 blur-3xl dark:bg-brand/10"></div>
+    <div class="absolute -right-24 top-48 h-80 w-80 rounded-full bg-orange-100/60 blur-3xl dark:bg-fuchsia-500/10"></div>
+  </div>
+
+  <main class="mx-auto flex min-h-screen max-w-6xl items-center px-4 py-10 sm:px-6 lg:px-8">
+    <div class="grid w-full gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-start lg:gap-12">
+      <section aria-labelledby="page-title" class="pt-2 lg:pt-8">
+        <p class="inline-flex items-center gap-2 rounded-full border border-line bg-white/80 px-3 py-1 text-[0.68rem] font-extrabold uppercase tracking-[0.18em] text-brand-dark shadow-sm dark:border-slate-700 dark:bg-slate-900/80 dark:text-pink-300">
+          <span class="h-1.5 w-1.5 rounded-full bg-brand"></span>
+          Materi 06 · Tailwind Lanjutan
+        </p>
+
+        <h1 id="page-title" class="mt-5 text-balance text-4xl font-extrabold leading-[1.05] tracking-[-0.04em] text-ink sm:text-5xl dark:text-white">
+          Form <span class="text-brand dark:text-pink-400">Pendaftaran</span>
+        </h1>
+        <p class="mt-5 max-w-lg text-base leading-7 text-ink-soft dark:text-slate-300">
+          Isi data diri dan pilih kelas yang ingin diikuti. Form ini mendukung mode terang dan gelap, serta menampilkan status input secara jelas.
+        </p>
+
+        <dl class="mt-8 space-y-4">
+          <div class="flex items-start gap-3">
+            <span class="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-brand-soft text-brand dark:bg-pink-500/15 dark:text-pink-300">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
+                <path d="M12 3 4 7l8 4 8-4-8-4Z"></path>
+                <path d="m4 12 8 4 8-4"></path>
+                <path d="m4 17 8 4 8-4"></path>
+              </svg>
+            </span>
+            <div>
+              <dt class="text-sm font-bold text-ink dark:text-slate-100">Pilih kelas sesuai minat</dt>
+              <dd class="mt-1 text-sm leading-6 text-ink-soft dark:text-slate-400">Tersedia kelas HTML, CSS, Tailwind, dan JavaScript. Kelas React ditandai penuh.</dd>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-brand-soft text-brand dark:bg-pink-500/15 dark:text-pink-300">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="m8 12 3 3 5-6"></path>
+              </svg>
+            </span>
+            <div>
+              <dt class="text-sm font-bold text-ink dark:text-slate-100">Status input jelas</dt>
+              <dd class="mt-1 text-sm leading-6 text-ink-soft dark:text-slate-400">Fokus keyboard terlihat, email salah diberi tanda, dan pilihan penuh tidak bisa dipilih.</dd>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-brand-soft text-brand dark:bg-pink-500/15 dark:text-pink-300">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
+                <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 1 0 9.8 9.8Z"></path>
+              </svg>
+            </span>
+            <div>
+              <dt class="text-sm font-bold text-ink dark:text-slate-100">Siap mode gelap</dt>
+              <dd class="mt-1 text-sm leading-6 text-ink-soft dark:text-slate-400">Tambahkan class <code class="rounded bg-white px-1.5 py-0.5 font-mono text-[0.72rem] text-brand-dark ring-1 ring-line dark:bg-slate-800 dark:text-pink-300 dark:ring-slate-700">dark</code> pada elemen <code class="rounded bg-white px-1.5 py-0.5 font-mono text-[0.72rem] text-brand-dark ring-1 ring-line dark:bg-slate-800 dark:text-pink-300 dark:ring-slate-700">html</code> untuk menguji tema.</dd>
+            </div>
+          </div>
+        </dl>
+
+        <p class="mt-10 hidden text-xs font-semibold tracking-wide text-ink-soft/80 dark:text-slate-500 lg:block">Latihan Tailwind CSS lanjutan — state, variant, dan dark mode.</p>
+      </section>
+
+      <section aria-labelledby="form-title" class="rounded-[1.75rem] border border-line bg-surface/95 p-6 shadow-[0_24px_70px_rgba(157,23,77,0.10)] backdrop-blur sm:p-8 dark:border-slate-800 dark:bg-slate-900/95 dark:shadow-[0_24px_70px_rgba(0,0,0,0.35)]">
+        <div class="flex items-start justify-between gap-4 border-b border-line pb-6 dark:border-slate-800">
+          <div>
+            <p class="text-[0.68rem] font-extrabold uppercase tracking-[0.18em] text-brand-dark dark:text-pink-300">Pendaftaran Kelas</p>
+            <h2 id="form-title" class="mt-2 text-2xl font-extrabold tracking-tight text-ink dark:text-white">Data Peserta</h2>
+            <p class="mt-1 text-sm text-ink-soft dark:text-slate-400">Lengkapi formulir di bawah ini.</p>
+          </div>
+          <button type="button" id="theme-toggle" aria-pressed="false" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-line bg-surface-muted px-3 py-2 text-xs font-bold text-ink shadow-sm transition hover:-translate-y-0.5 hover:border-brand-ring hover:bg-brand-soft hover:text-brand-dark focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-ring/50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-pink-400/60 dark:hover:bg-slate-700 dark:focus-visible:ring-pink-500/30">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 1 0 9.8 9.8Z"></path>
+            </svg>
+            <span id="theme-toggle-label">Tema gelap</span> 
+          </button>
+        </div>
+
+        <form id="daftar-form" action="#" method="post" class="mt-6 space-y-5">
+          <div>
+            <label for="nama" class="block text-sm font-bold text-ink dark:text-slate-100">
+              Nama lengkap <span class="text-brand dark:text-pink-400">*</span>
+            </label>
+            <input
+              id="nama"
+              name="nama"
+              type="text"
+              autocomplete="name"
+              required
+              placeholder="Contoh: Tifani Aulia"
+              class="mt-2 block w-full rounded-xl border-line bg-white px-4 py-3 text-sm text-ink shadow-sm placeholder:text-slate-400 transition hover:border-brand-ring focus:border-brand focus:ring-brand focus-visible:ring-4 focus-visible:ring-brand-ring/50 dark:border-slate-700 dark:bg-slate-950/70 dark:text-slate-100 dark:placeholder:text-slate-500 dark:hover:border-slate-500 dark:focus:border-pink-400 dark:focus:ring-pink-400 dark:focus-visible:ring-pink-500/30"
+            >
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between gap-3">
+              <label for="email" class="block text-sm font-bold text-ink dark:text-slate-100">
+                Email <span class="text-brand dark:text-pink-400">*</span>
+              </label>
+              <span class="text-[0.7rem] font-semibold text-ink-soft dark:text-slate-400">Wajib</span>
+            </div>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              placeholder="nama@email.com"
+              aria-describedby="email-help email-error"
+              class="peer mt-2 block w-full rounded-xl border-line bg-white px-4 py-3 text-sm text-ink shadow-sm placeholder:text-slate-400 transition hover:border-brand-ring focus:border-brand focus:ring-brand focus-visible:ring-4 focus-visible:ring-brand-ring/50 invalid:border-danger invalid:text-danger invalid:focus:border-danger invalid:focus:ring-danger invalid:placeholder-shown:border-line invalid:placeholder-shown:text-ink invalid:placeholder-shown:focus:border-brand invalid:placeholder-shown:focus:ring-brand dark:border-slate-700 dark:bg-slate-950/70 dark:text-slate-100 dark:placeholder:text-slate-500 dark:hover:border-slate-500 dark:focus:border-pink-400 dark:focus:ring-pink-400 dark:focus-visible:ring-pink-500/30 dark:invalid:border-rose-400 dark:invalid:text-rose-300 dark:invalid:focus:border-rose-400 dark:invalid:focus:ring-rose-400 dark:invalid:placeholder-shown:border-slate-700 dark:invalid:placeholder-shown:text-slate-100 dark:invalid:placeholder-shown:focus:border-pink-400 dark:invalid:placeholder-shown:focus:ring-pink-400"
+            >
+            <p id="email-help" class="mt-2 text-xs leading-5 text-ink-soft peer-invalid:hidden peer-invalid:peer-placeholder-shown:block dark:text-slate-400">
+              Gunakan email aktif, contoh: <span class="font-semibold text-ink dark:text-slate-200">nama@email.com</span>.
+            </p>
+            <p id="email-error" class="mt-2 hidden items-center gap-1.5 text-xs font-semibold text-danger peer-invalid:flex peer-invalid:peer-placeholder-shown:hidden dark:text-rose-300" aria-live="polite">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M12 7v5"></path>
+                <path d="M12 16h.01"></path>
+              </svg>
+              Format email belum benar. Pastikan ada nama, <span class="font-mono">@</span>, dan domain.
+            </p>
+          </div>
+
+          <fieldset>
+            <legend class="text-sm font-bold text-ink dark:text-slate-100">
+              Pilihan kelas <span class="text-brand dark:text-pink-400">*</span>
+            </legend>
+            <div class="mt-2 grid gap-2 sm:grid-cols-2">
+              <label class="group flex cursor-pointer items-start gap-3 rounded-xl border border-line bg-white p-3.5 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-ring hover:shadow-md has-[:checked]:border-brand has-[:checked]:bg-brand-soft/50 has-[:checked]:ring-2 has-[:checked]:ring-brand/25 has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand-ring/50 has-[:disabled]:cursor-not-allowed has-[:disabled]:bg-slate-50 has-[:disabled]:opacity-60 has-[:disabled]:shadow-none has-[:disabled]:hover:translate-y-0 has-[:disabled]:hover:border-line has-[:disabled]:hover:shadow-none dark:border-slate-700 dark:bg-slate-950/50 dark:hover:border-slate-500 dark:has-[:checked]:border-pink-400 dark:has-[:checked]:bg-pink-500/10 dark:has-[:checked]:ring-pink-500/25 dark:has-[:focus-visible]:ring-pink-500/30 dark:has-[:disabled]:bg-slate-900/60 dark:has-[:disabled]:hover:border-slate-800">
+                <input
+                  id="kelas-html"
+                  name="kelas"
+                  type="radio"
+                  value="html-dasar"
+                  required
+                  class="mt-0.5 h-4 w-4 shrink-0 border-line text-brand shadow-sm focus:ring-brand focus:ring-offset-0 focus-visible:ring-4 focus-visible:ring-brand-ring/50 disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-600 dark:bg-slate-900 dark:text-pink-500 dark:focus:ring-pink-400 dark:focus-visible:ring-pink-500/30 dark:focus:ring-offset-slate-900"
+                >
+                <span class="min-w-0 flex-1">
+                  <span class="flex items-center justify-between gap-2">
+                    <span class="text-sm font-bold text-ink dark:text-slate-100">HTML Dasar</span>
+                    <span class="text-[0.65rem] font-bold text-ink-soft dark:text-slate-400">90 menit</span>
+                  </span>
+                  <span class="mt-1 block text-xs leading-5 text-ink-soft dark:text-slate-400">Struktur halaman dan form semantik.</span>
+                </span>
+              </label>
+
+              <label class="group flex cursor-pointer items-start gap-3 rounded-xl border border-line bg-white p-3.5 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-ring hover:shadow-md has-[:checked]:border-brand has-[:checked]:bg-brand-soft/50 has-[:checked]:ring-2 has-[:checked]:ring-brand/25 has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand-ring/50 has-[:disabled]:cursor-not-allowed has-[:disabled]:bg-slate-50 has-[:disabled]:opacity-60 has-[:disabled]:shadow-none has-[:disabled]:hover:translate-y-0 has-[:disabled]:hover:border-line has-[:disabled]:hover:shadow-none dark:border-slate-700 dark:bg-slate-950/50 dark:hover:border-slate-500 dark:has-[:checked]:border-pink-400 dark:has-[:checked]:bg-pink-500/10 dark:has-[:checked]:ring-pink-500/25 dark:has-[:focus-visible]:ring-pink-500/30 dark:has-[:disabled]:bg-slate-900/60 dark:has-[:disabled]:hover:border-slate-800">
+                <input
+                  id="kelas-css"
+                  name="kelas"
+                  type="radio"
+                  value="css-dasar"
+                  class="mt-0.5 h-4 w-4 shrink-0 border-line text-brand shadow-sm focus:ring-brand focus:ring-offset-0 focus-visible:ring-4 focus-visible:ring-brand-ring/50 disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-600 dark:bg-slate-900 dark:text-pink-500 dark:focus:ring-pink-400 dark:focus-visible:ring-pink-500/30 dark:focus:ring-offset-slate-900"
+                >
+                <span class="min-w-0 flex-1">
+                  <span class="flex items-center justify-between gap-2">
+                    <span class="text-sm font-bold text-ink dark:text-slate-100">CSS Dasar</span>
+                    <span class="text-[0.65rem] font-bold text-ink-soft dark:text-slate-400">90 menit</span>
+                  </span>
+                  <span class="mt-1 block text-xs leading-5 text-ink-soft dark:text-slate-400">Warna, tipografi, dan layout responsif.</span>
+                </span>
+              </label>
+
+              <label class="group flex cursor-pointer items-start gap-3 rounded-xl border border-line bg-white p-3.5 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-ring hover:shadow-md has-[:checked]:border-brand has-[:checked]:bg-brand-soft/50 has-[:checked]:ring-2 has-[:checked]:ring-brand/25 has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand-ring/50 has-[:disabled]:cursor-not-allowed has-[:disabled]:bg-slate-50 has-[:disabled]:opacity-60 has-[:disabled]:shadow-none has-[:disabled]:hover:translate-y-0 has-[:disabled]:hover:border-line has-[:disabled]:hover:shadow-none dark:border-slate-700 dark:bg-slate-950/50 dark:hover:border-slate-500 dark:has-[:checked]:border-pink-400 dark:has-[:checked]:bg-pink-500/10 dark:has-[:checked]:ring-pink-500/25 dark:has-[:focus-visible]:ring-pink-500/30 dark:has-[:disabled]:bg-slate-900/60 dark:has-[:disabled]:hover:border-slate-800">
+                <input
+                  id="kelas-tailwind"
+                  name="kelas"
+                  type="radio"
+                  value="tailwind-lanjutan"
+                  class="mt-0.5 h-4 w-4 shrink-0 border-line text-brand shadow-sm focus:ring-brand focus:ring-offset-0 focus-visible:ring-4 focus-visible:ring-brand-ring/50 disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-600 dark:bg-slate-900 dark:text-pink-500 dark:focus:ring-pink-400 dark:focus-visible:ring-pink-500/30 dark:focus:ring-offset-slate-900"
+                >
+                <span class="min-w-0 flex-1">
+                  <span class="flex items-center justify-between gap-2">
+                    <span class="text-sm font-bold text-ink dark:text-slate-100">Tailwind Lanjutan</span>
+                    <span class="text-[0.65rem] font-bold text-ink-soft dark:text-slate-400">120 menit</span>
+                  </span>
+                  <span class="mt-1 block text-xs leading-5 text-ink-soft dark:text-slate-400">Utility, varian state, dan tema gelap.</span>
+                </span>
+              </label>
+
+              <label class="group flex cursor-pointer items-start gap-3 rounded-xl border border-line bg-white p-3.5 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-ring hover:shadow-md has-[:checked]:border-brand has-[:checked]:bg-brand-soft/50 has-[:checked]:ring-2 has-[:checked]:ring-brand/25 has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand-ring/50 has-[:disabled]:cursor-not-allowed has-[:disabled]:bg-slate-50 has-[:disabled]:opacity-60 has-[:disabled]:shadow-none has-[:disabled]:hover:translate-y-0 has-[:disabled]:hover:border-line has-[:disabled]:hover:shadow-none dark:border-slate-700 dark:bg-slate-950/50 dark:hover:border-slate-500 dark:has-[:checked]:border-pink-400 dark:has-[:checked]:bg-pink-500/10 dark:has-[:checked]:ring-pink-500/25 dark:has-[:focus-visible]:ring-pink-500/30 dark:has-[:disabled]:bg-slate-900/60 dark:has-[:disabled]:hover:border-slate-800">
+                <input
+                  id="kelas-javascript"
+                  name="kelas"
+                  type="radio"
+                  value="javascript-dasar"
+                  class="mt-0.5 h-4 w-4 shrink-0 border-line text-brand shadow-sm focus:ring-brand focus:ring-offset-0 focus-visible:ring-4 focus-visible:ring-brand-ring/50 disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-600 dark:bg-slate-900 dark:text-pink-500 dark:focus:ring-pink-400 dark:focus-visible:ring-pink-500/30 dark:focus:ring-offset-slate-900"
+                >
+                <span class="min-w-0 flex-1">
+                  <span class="flex items-center justify-between gap-2">
+                    <span class="text-sm font-bold text-ink dark:text-slate-100">JavaScript Dasar</span>
+                    <span class="text-[0.65rem] font-bold text-ink-soft dark:text-slate-400">120 menit</span>
+                  </span>
+                  <span class="mt-1 block text-xs leading-5 text-ink-soft dark:text-slate-400">Logika, fungsi, dan interaksi dasar.</span>
+                </span>
+              </label>
+
+              <label class="group flex cursor-not-allowed items-start gap-3 rounded-xl border border-line bg-slate-50 p-3.5 opacity-60 shadow-none sm:col-span-2 dark:border-slate-800 dark:bg-slate-900/60">
+                <input
+                  id="kelas-react"
+                  name="kelas"
+                  type="radio"
+                  value="react-dasar"
+                  disabled
+                  class="mt-0.5 h-4 w-4 shrink-0 cursor-not-allowed border-slate-300 text-slate-400 shadow-sm disabled:cursor-not-allowed disabled:border-slate-300 disabled:bg-slate-100 disabled:text-slate-400 disabled:opacity-60 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-500 dark:disabled:border-slate-700 dark:disabled:bg-slate-800 dark:disabled:text-slate-400"
+                >
+                <span class="min-w-0 flex-1">
+                  <span class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="text-sm font-bold text-ink-soft dark:text-slate-400">React Dasar</span>
+                    <span class="inline-flex items-center gap-1 rounded-full bg-slate-200 px-2 py-0.5 text-[0.62rem] font-extrabold uppercase tracking-wide text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true">
+                        <path d="M18 6 6 18"></path>
+                        <path d="m6 6 12 12"></path>
+                      </svg>
+                      Kuota penuh
+                    </span>
+                  </span>
+                  <span class="mt-1 block text-xs leading-5 text-ink-soft/80 dark:text-slate-500">Komponen dan props. Pilihan ini dinonaktifkan karena kuota habis.</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="rounded-2xl border border-line bg-surface-muted/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
+            <legend class="px-1 text-sm font-bold text-ink dark:text-slate-100">Persetujuan</legend>
+            <label for="persetujuan" class="mt-1 flex items-start gap-3 text-sm text-ink-soft dark:text-slate-300">
+              <input
+                id="persetujuan"
+                name="persetujuan"
+                type="checkbox"
+                required
+                class="mt-0.5 h-4 w-4 rounded border-line text-brand shadow-sm transition hover:border-brand-ring focus:ring-brand focus:ring-offset-0 focus-visible:ring-4 focus-visible:ring-brand-ring/50 dark:border-slate-600 dark:bg-slate-900 dark:text-pink-500 dark:focus:ring-pink-400 dark:focus-visible:ring-pink-500/30 dark:focus:ring-offset-slate-900"
+              >
+              <span class="leading-6">
+                Saya menyetujui penggunaan data ini untuk keperluan pendaftaran kelas.
+                <span class="font-semibold text-ink dark:text-slate-100">Wajib dicentang.</span>
+              </span>
+            </label>
+          </fieldset>
+
+          <div class="flex flex-col gap-3 border-t border-line pt-6 sm:flex-row sm:items-center dark:border-slate-800">
+            <button
+              type="submit"
+              class="inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-5 py-3 text-sm font-bold text-white shadow-lg shadow-brand/20 transition hover:-translate-y-0.5 hover:bg-brand-dark focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-surface dark:shadow-none dark:focus-visible:ring-pink-500/40 dark:focus-visible:ring-offset-slate-900"
+            >
+              Kirim pendaftaran
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+            <p class="text-xs leading-5 text-ink-soft dark:text-slate-400">
+              <span class="font-semibold text-brand dark:text-pink-400">*</span> menandakan kolom wajib diisi.
+            </p>
+          </div>
+
+          <p id="form-status" role="status" hidden class="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-700 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-300">
+            Pendaftaran siap dikirim. Data sudah lolos validasi.
+          </p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.getElementById('theme-toggle');
+      const label = document.getElementById('theme-toggle-label');
+      if (!toggle || !label) return;
+
+      function sync() {
+        const dark = root.classList.contains('dark');
+        toggle.setAttribute('aria-pressed', String(dark));
+        label.textContent = dark ? 'Tema terang' : 'Tema gelap';
+        toggle.querySelector('svg').outerHTML = dark
+          ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2.5"></path><path d="M12 19.5V22"></path><path d="m4.9 4.9 1.8 1.8"></path><path d="m17.3 17.3 1.8 1.8"></path><path d="M2 12h2.5"></path><path d="M19.5 12H22"></path><path d="m4.9 19.1 1.8-1.8"></path><path d="m17.3 6.7 1.8-1.8"></path></svg>'
+          : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 1 0 9.8 9.8Z"></path></svg>';
+      }
+
+      toggle.addEventListener('click', function () {
+        root.classList.toggle('dark');
+        sync();
+      });
+
+      const form = document.getElementById('daftar-form');
+      const status = document.getElementById('form-status');
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        status.hidden = false;
+        status.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+
+      sync();
+    })();
+  </script>
+</body>
+</html>
